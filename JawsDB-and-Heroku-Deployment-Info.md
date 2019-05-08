@@ -8,3 +8,9 @@ JawsDB Info:
 Heroku Link:
 
 https://peaceful-waters-90723.herokuapp.com/
+
+HandyManPlan.com Redirect
+
+shallow-shallot-3upxd3s6d6r676n1tugfpmn9.herokudns.com
+
+(instructions say to configure your app's DNS provider to point to that DNS target to add handymanplan.com as our app's domain)
